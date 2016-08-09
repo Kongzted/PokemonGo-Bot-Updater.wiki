@@ -1,0 +1,1 @@
+[Read getting started here.](http://kongzted.net/projekter/PGB/get-started.html)
