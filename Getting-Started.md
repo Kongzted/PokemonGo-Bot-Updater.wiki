@@ -1,1 +1,1 @@
-[Read getting started here.](http://kongzted.net/projekter/PGB/get-started.html)
+[Get Started here.](http://kongzted.net/projekter/PGB/get-started.html)
